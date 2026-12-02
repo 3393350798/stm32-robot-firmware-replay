@@ -1,0 +1,14 @@
+{
+  "mcu": "STM32F103C8T6",
+  "mcu_reference": "",
+  "bindings": {
+    "left_pwm": "PA0",
+    "left_in1": "PB0",
+    "left_in2": "PB1",
+    "ir0": "PA4",
+    "encoder_left_a": "PA6",
+    "encoder_left_b": "PA7",
+    "sonar_front_trig": "PA8",
+    "sonar_front_echo": "PB8"
+  }
+}

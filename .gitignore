@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.local/
+build/
+dist/
+output/
+*.egg-info/
+*.elf
+*.axf
+*.hex
+*.bin
+*.log
+.env
+.env.*
+conversation-notes.md

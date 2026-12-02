@@ -1,0 +1,12 @@
+{
+  "renode": "",
+  "bin_address": "0x08000000",
+  "vision_uart": "usart1",
+  "encoder_cpr": 400,
+  "ir_threshold": 0.5,
+  "motor_signs": [
+    1,
+    1
+  ],
+  "cpu_mips": 8
+}

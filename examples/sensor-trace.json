@@ -1,0 +1,101 @@
+{
+  "format": "stm32-robot-firmware-trace",
+  "version": 2,
+  "step_ms": 32,
+  "source_start_ms": 0,
+  "peripherals": {
+    "model": "STM32F103C8T6",
+    "bindings": {
+      "left_pwm": "PA0",
+      "left_in1": "PB0",
+      "left_in2": "PB1",
+      "ir0": "PA4",
+      "encoder_left_a": "PA6",
+      "encoder_left_b": "PA7",
+      "sonar_front_trig": "PA8",
+      "sonar_front_echo": "PB8"
+    },
+    "vision_uart": "usart1",
+    "encoder_cpr": 400,
+    "ir_threshold": 0.5,
+    "motor_signs": [
+      1,
+      1
+    ],
+    "cpu_mips": 8
+  },
+  "samples": [
+    {
+      "time_ms": 0,
+      "ir": [
+        0.25
+      ],
+      "sonar_m": {
+        "front": 0.2
+      },
+      "encoder_rad": [
+        0,
+        0
+      ],
+      "uart_in": []
+    },
+    {
+      "time_ms": 32,
+      "ir": [
+        0.25
+      ],
+      "sonar_m": {
+        "front": 0
+      },
+      "encoder_rad": [
+        0.031416,
+        0
+      ],
+      "uart_in": []
+    },
+    {
+      "time_ms": 64,
+      "ir": [
+        0.75
+      ],
+      "sonar_m": {
+        "front": 0.2
+      },
+      "encoder_rad": [
+        0.062832,
+        0
+      ],
+      "uart_in": [
+        85
+      ]
+    },
+    {
+      "time_ms": 96,
+      "ir": [
+        0.75
+      ],
+      "sonar_m": {
+        "front": 0.2
+      },
+      "encoder_rad": [
+        0.094248,
+        0
+      ],
+      "uart_in": []
+    },
+    {
+      "time_ms": 128,
+      "ir": [
+        0.75
+      ],
+      "sonar_m": {
+        "front": 0.2
+      },
+      "encoder_rad": [
+        0.125664,
+        0
+      ],
+      "uart_in": []
+    }
+  ]
+}
